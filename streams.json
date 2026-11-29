@@ -17318,5 +17318,19 @@
   "game": "人生ゲーム for Nintendo Switch",
   "collabs": [],
   "unit": "Oriens"
+ },
+ {
+  "id": "OTG-bf36djA",
+  "title": "【スプラ3】にじスミナガ祭り with スミナガの皆さん【にじさんじ / 赤城ウェン】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-11-29T11:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=OTG-bf36djA",
+  "thumb": "https://i.ytimg.com/vi/OTG-bf36djA/mqdefault.jpg?v=6b0bf593",
+  "channel": "赤城ウェン / Akagi Wen【にじさんじ】",
+  "own": true,
+  "game": "スプラトゥーン3",
+  "collabs": []
  }
 ]
