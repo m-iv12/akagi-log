@@ -15434,11 +15434,11 @@
   "channel": "赤城ウェン / Akagi Wen【にじさんじ】",
   "channel_id": "UC1vawzfbCnRpHT9SJ5pHlHw",
   "url": "https://www.youtube.com/watch?v=FfpESFgqPkk",
-  "thumb": "https://i.ytimg.com/vi/FfpESFgqPkk/mqdefault.jpg?v=6b13f264",
+  "thumb": "https://i.ytimg.com/vi/FfpESFgqPkk/mqdefault.jpg",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-05T14:51:37Z",
-  "end": null,
+  "end": "2026-12-05T16:07:32Z",
   "own": true
  }
 }
