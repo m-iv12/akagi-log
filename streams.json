@@ -17430,5 +17430,19 @@
   "own": true,
   "game": "プチプラネット",
   "collabs": []
+ },
+ {
+  "id": "ytBIOiWIZPI",
+  "title": "【VALORANT】顔合わせ！#にじクアドラ with サムネの皆【にじさんじ / 赤城ウェン】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-09T12:30:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=ytBIOiWIZPI",
+  "thumb": "https://i.ytimg.com/vi/ytBIOiWIZPI/mqdefault.jpg?v=6b194703",
+  "channel": "赤城ウェン / Akagi Wen【にじさんじ】",
+  "own": true,
+  "game": "VALORANT",
+  "collabs": []
  }
 ]
