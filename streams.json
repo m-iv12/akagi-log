@@ -17478,5 +17478,25 @@
     "url": "https://www.youtube.com/watch?v=3TX6g6c8GFE"
    }
   ]
+ },
+ {
+  "id": "YvMg0b70iXo",
+  "title": "【VALORANT】チーム葛葉３ー１日目！#にじクアドラ with サムネの皆【にじさんじ / 赤城ウェン】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-11T08:15:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=YvMg0b70iXo",
+  "thumb": "https://i.ytimg.com/vi/YvMg0b70iXo/mqdefault.jpg?v=6b1baf78",
+  "channel": "赤城ウェン / Akagi Wen【にじさんじ】",
+  "own": true,
+  "game": "VALORANT",
+  "collabs": [
+   {
+    "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+    "title": "【VALORANT】にじクアドラスクリム【小柳ロウ/にじさんじ】",
+    "url": "https://www.youtube.com/watch?v=IPPTzDB2XDg"
+   }
+  ]
  }
 ]
