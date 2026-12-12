@@ -17518,5 +17518,19 @@
     "url": "https://www.youtube.com/watch?v=wuc5TCAOjmU"
    }
   ]
+ },
+ {
+  "id": "6wDoBZazcrc",
+  "title": "【VALORANT】本番！チーム葛葉！#にじクアドラ with サムネの皆【にじさんじ / 赤城ウェン】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-12T05:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=6wDoBZazcrc",
+  "thumb": "https://i.ytimg.com/vi/6wDoBZazcrc/mqdefault.jpg?v=6b1cc75e",
+  "channel": "赤城ウェン / Akagi Wen【にじさんじ】",
+  "own": true,
+  "game": "VALORANT",
+  "collabs": []
  }
 ]
