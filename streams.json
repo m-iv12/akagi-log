@@ -17566,5 +17566,19 @@
   "own": true,
   "game": "VCR STORY",
   "collabs": []
+ },
+ {
+  "id": "BuATcf6XrgI",
+  "title": "【突然の朝枠】１２月だって急におはよう！オハ城2026【赤城ウェン/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-14T22:16:55Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=BuATcf6XrgI",
+  "thumb": "https://i.ytimg.com/vi/BuATcf6XrgI/mqdefault.jpg?v=6b20692d",
+  "channel": "赤城ウェン / Akagi Wen【にじさんじ】",
+  "own": true,
+  "game": "突然の朝枠",
+  "collabs": []
  }
 ]
