@@ -3456,11 +3456,11 @@
   "channel": "星導ショウ / Hoshirube Sho【にじさんじ】",
   "channel_id": "UCgZ0pH7j6c9z-pkOG3PYw1Q",
   "url": "https://www.youtube.com/watch?v=xlzBcClRb4A",
-  "thumb": "https://i.ytimg.com/vi/xlzBcClRb4A/mqdefault.jpg?v=6b250e6a",
+  "thumb": "https://i.ytimg.com/vi/xlzBcClRb4A/mqdefault.jpg",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-18T11:08:26Z",
-  "end": null,
+  "end": "2026-12-18T13:19:24Z",
   "own": false,
   "source": "auto"
  }
